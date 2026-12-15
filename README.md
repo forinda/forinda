@@ -132,11 +132,8 @@ I build frameworks other developers actually use, and tools that respect the dev
 ## 📊 Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=forinda&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=818cf8&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=forinda&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&langs_count=8" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=forinda&hide_border=true&background=0d1117&ring=22d3ee&fire=818cf8&currStreakLabel=22d3ee&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Contribution streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=forinda&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9&langs_count=8&cache_seconds=86400" alt="Top languages" />
+  <img height="170" src="https://streak-stats.demolab.com?user=forinda&hide_border=true&background=0d1117&ring=22d3ee&fire=818cf8&currStreakLabel=22d3ee&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="Contribution streak" />
 </p>
 
 ## ✍️ Writing & teaching
