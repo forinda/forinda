@@ -58,13 +58,13 @@ I build frameworks other developers actually use, and tools that respect the dev
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://forinda.github.io/z-ui-website">z-ui</a></h3>
+      <h3><a href="https://zui.forinda.org">z-ui</a></h3>
       A lean, cross-platform desktop UI framework in Zig, built from the ground up: its own Wayland, Win32 and Cocoa backends, software renderer and font engine.
       <br /><br />
       <img src="https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white" alt="Zig" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/forinda/swala">swala</a></h3>
+      <h3><a href="https://swala.forinda.org">swala</a></h3>
       A fast code editor built on z-ui: files of any size, every action a command, made for agents and collaboration.
       <br /><br />
       <img src="https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=white" alt="Zig" />
